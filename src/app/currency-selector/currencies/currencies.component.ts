@@ -1,6 +1,7 @@
 import {Component, Input, OnInit, ViewChild, ViewContainerRef} from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-currencies',
   templateUrl: './currencies.component.html',
   styleUrls: ['../currency-selector.component.scss']

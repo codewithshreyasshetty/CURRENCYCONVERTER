@@ -5,6 +5,7 @@ import {CurrencyServiceComponent} from "../currency-service/currency-service.com
 
 
 @Component({
+  standalone: false,
   selector: 'app-currency-selector',
   templateUrl: './currency-selector.component.html',
   styleUrls: ['../../styles/default.scss','./currency-selector.component.scss']

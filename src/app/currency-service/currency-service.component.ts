@@ -1,6 +1,6 @@
 import {Injectable} from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Currency } from 'src/app/Currency';
+import { Currency } from '../Currency';
 //import { CURRENCIES } from 'src/app/mock-currency';
 
 @Injectable({
